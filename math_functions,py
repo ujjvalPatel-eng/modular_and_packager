@@ -1,0 +1,49 @@
+import math
+
+# ---------------- TRIGONOMETRY FUNCTIONS ---------------- #
+
+def sine(angle):
+    radians = math.radians(angle)
+    return math.sin(radians)
+
+
+def cosine(angle):
+    radians = math.radians(angle)
+    return math.cos(radians)
+
+
+def tangent(angle):
+    radians = math.radians(angle)
+    return math.tan(radians)
+
+
+# ---------------- LOGARITHM FUNCTIONS ---------------- #
+
+def natural_log(number):
+    return math.log(number)
+
+
+def log_base_10(number):
+    return math.log10(number)
+
+
+def custom_log(number, base):
+    return math.log(number, base)
+
+
+# ---------------- FACTORIAL FUNCTION ---------------- #
+
+def factorial(number):
+    return math.factorial(number)
+
+# ---------------- COMPOUND INTEREST FUNCTION ---------------- #
+
+def calculate_compound_interest(principal, rate, time, compounds_per_year):
+    
+    amount = principal * (
+        1 + (rate / 100) / compounds_per_year
+    ) ** (compounds_per_year * time)
+
+    compound_interest = amount - principal
+
+    return amount, compound_interest
