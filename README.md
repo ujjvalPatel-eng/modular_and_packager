@@ -50,3 +50,8 @@ Then select one of the available modules from the on-screen menu.
 - This package is intended for learning and demonstration.
 - File operations are basic and assume valid file paths.
 - Random and math helpers are designed for simple interactive use.
+
+## Author
+
+**Ujjval Patel**  
+Aspiring Data Analyst
